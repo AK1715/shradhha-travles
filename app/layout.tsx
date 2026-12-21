@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 import { Bricolage_Grotesque, DM_Sans } from "next/font/google";
 import "./globals.css";
 
-const BASE_URL = "https://shradhha-travles-all-india.vercel.app";
+const BASE_URL = "https://shradhha-travles-all-india.vercel.app/";
 
 const display = Bricolage_Grotesque({
   subsets: ["latin"],
