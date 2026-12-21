@@ -1,7 +1,7 @@
 
 import type { MetadataRoute } from "next";
 
-const BASE_URL = "https://shradhha-travles-all-india.vercel.app/";
+const BASE_URL = "https://shradhha-travles-all-india.vercel.app";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   return [
@@ -12,13 +12,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 1,
     },
     {
-      url: `${BASE_URL}/about`,
+      url: `${BASE_URL}`,
       lastModified: new Date(),
       changeFrequency: "monthly",
       priority: 0.8,
     },
     {
-      url: `${BASE_URL}/contact`,
+      url: `${BASE_URL}`,
       lastModified: new Date(),
       changeFrequency: "monthly",
       priority: 0.8,
