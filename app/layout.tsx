@@ -17,28 +17,30 @@ const body = DM_Sans({
   display: "swap",
 });
 
+
 export const metadata: Metadata = {
   metadataBase: new URL(BASE_URL),
 
   title: {
-    default: "Shraddha Tours & Travels | All India Car Rental",
+    default:
+      "Car Rental in Nallasopara | Shraddha Tours & Travels",
     template: "%s | Shraddha Tours & Travels",
   },
 
   description:
-    "Book Maruti Suzuki Ertiga Tour M with Shraddha Tours & Travels in Nallasopara East, Palghar. All India Permit car rental for local, outstation and long-distance travel.",
+    "Looking for car rental in Nallasopara, Palghar? Book a Maruti Suzuki Ertiga with All India Permit for local, outstation and long-distance journeys. Contact Shraddha Tours & Travels.",
 
   applicationName: "Shraddha Tours & Travels",
 
   keywords: [
-    "Shraddha Tours and Travels",
-    "car rental Nallasopara",
-    "Ertiga on rent Nallasopara",
-    "car rental Palghar",
+    "car rental in Nallasopara",
+    "Ertiga on rent in Nallasopara",
+    "car rental in Nallasopara East",
+    "taxi service in Nallasopara",
+    "car rental in Palghar",
     "All India Permit car rental",
     "outstation car rental",
-    "Maruti Suzuki Ertiga rental",
-    "taxi service Nallasopara",
+    "Shraddha Tours and Travels",
   ],
 
   alternates: {
@@ -50,20 +52,18 @@ export const metadata: Metadata = {
     locale: "en_IN",
     url: BASE_URL,
     siteName: "Shraddha Tours & Travels",
-    title: "Shraddha Tours & Travels | All India Car Rental",
+    title:
+      "Car Rental in Nallasopara | Shraddha Tours & Travels",
     description:
-      "Book an Ertiga Tour M with All India Permit from Nallasopara East, Palghar. Contact Shraddha Tours & Travels for your journey.",
-  },
-
-  twitter: {
-    card: "summary_large_image",
-    title: "Shraddha Tours & Travels | All India Car Rental",
-    description:
-      "Reliable Ertiga car rental from Nallasopara East, Palghar.",
-  },
-
-  verification: {
-    google: "Z6WxW-eTbeUG5B_-S5xUVO0KiryEivgCUiBZXJPvdJg",
+      "Book an Ertiga with All India Permit for local and outstation journeys from Nallasopara East, Palghar.",
+    images: [
+      {
+        url: "/og-image.jpg",
+        width: 1200,
+        height: 630,
+        alt: "Shraddha Tours & Travels Car Rental",
+      },
+    ],
   },
 
   robots: {
@@ -75,6 +75,7 @@ export const metadata: Metadata = {
     },
   },
 };
+
 
 export default function RootLayout({
   children,
